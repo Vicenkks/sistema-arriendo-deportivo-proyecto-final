@@ -1,0 +1,21 @@
+# Archivos generados por Python
+__pycache__/
+*.py[oc]
+.pytest_cache/
+build/
+dist/
+wheels/
+*.egg-info
+
+# Entornos virtuales
+.venv/
+venv/
+
+# Base de datos local (se genera automáticamente al ejecutar la aplicación)
+data/*.db
+data/*.db-journal
+
+# Editores / sistema
+.vscode/
+.idea/
+.DS_Store
